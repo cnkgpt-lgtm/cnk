@@ -1,0 +1,5 @@
+{
+  "name": "Arsip Digital Cerdas",
+  "description": "A modern digital archive application using React and Google Gemini for intelligent document management, including metadata storage, version control, and AI-powered OCR.",
+  "requestFramePermissions": []
+}
